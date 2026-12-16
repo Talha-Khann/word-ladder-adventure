@@ -1,10 +1,10 @@
-# 🧩 Word Ladder Adventure
+#  Word Ladder Adventure
 
 A Python-based word puzzle game where players transform one word into another by changing one letter at a time — powered by real dictionary lookups and multiple AI search algorithms.
 
 ---
 
-## 🎮 What is Word Ladder?
+##  What is Word Ladder?
 
 Word Ladder is a classic puzzle invented by Lewis Carroll. The goal is to go from a **start word** to a **target word** by changing **one letter at a time**, where every step must be a valid English word.
 
@@ -15,7 +15,7 @@ CAT → COT → DOT → DOG
 
 ---
 
-## ✨ Features
+##  Features
 
 - 🔤 **Real dictionary validation** — words are checked live using the [Datamuse API](https://www.datamuse.com/api/)
 - 🤖 **5 built-in AI search algorithms** to find the optimal path:
@@ -24,9 +24,9 @@ CAT → COT → DOT → DOG
   - GBFS (Greedy Best-First Search)
   - UCS (Uniform Cost Search)
   - A\* (A-Star Search)
-- 🚫 **Challenge modes** — restrict certain letters or ban specific words
-- 🌳 **Graph visualization** — generates a visual tree of the solution path using Graphviz
-- 🖥️ **Game UI** — interactive interface for playing the game
+-  **Challenge modes** — restrict certain letters or ban specific words
+-  **Graph visualization** — generates a visual tree of the solution path using Graphviz
+-  **Game UI** — interactive interface for playing the game
 
 ---
 
@@ -43,7 +43,7 @@ word-ladder-adventure/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -61,7 +61,7 @@ python game_ui.py
 
 ---
 
-## 🧠 How the Algorithms Work
+##  How the Algorithms Work
 
 | Algorithm | Strategy | Finds Shortest Path? |
 |-----------|----------|----------------------|
@@ -73,7 +73,7 @@ python game_ui.py
 
 ---
 
-## 🌳 Visualization Example
+##  Visualization Example
 
 After solving a puzzle, the game generates a graph showing the solution path (blue) and alternative word branches (red dashed):
 
@@ -93,4 +93,4 @@ After solving a puzzle, the game generates a graph showing the solution path (bl
 
 ## 👤 Author
 
-Made with ❤️ by **Talha Khan**
+Made with by **Talha Khan**
